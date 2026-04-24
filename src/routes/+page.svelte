@@ -61,7 +61,7 @@
 		<div class="flex items-center mt-10 space-x-4">
 			<button
 				onclick={launchToast}
-				class="flex items-center space-x-2 text-lg py-2 font-bold px-5 rounded-xl bg-amber-300 border-2 border-amber-400 shadow"
+				class="flex items-center space-x-2 text-lg py-2 font-bold px-5 rounded-xl bg-amber-300 border-2 border-amber-400 shadow-sm"
 			>
 				<svg
 					xmlns="http://www.w3.org/2000/svg"
@@ -160,6 +160,8 @@
 </div>
 
 <style lang="postcss">
+	@reference "tailwindcss";
+
 	:not(pre) > code,
 	pre {
 		@apply p-5 block;

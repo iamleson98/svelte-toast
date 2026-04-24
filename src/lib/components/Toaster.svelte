@@ -21,6 +21,7 @@
 		containerClassName = undefined
 	}: Props = $props();
 
+	// svelte-ignore state_referenced_locally
 	const { toasts, handlers } = useToaster(toastOptions);
 
 	let _toasts: DOMToast[] = $derived(

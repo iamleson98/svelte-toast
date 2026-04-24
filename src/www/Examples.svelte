@@ -39,6 +39,8 @@
 {/each}
 
 <style lang="postcss">
+	@reference "tailwindcss";
+
 	input[type='radio'] {
 		@apply appearance-none;
 	}
