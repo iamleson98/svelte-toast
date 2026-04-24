@@ -1,3 +1,5 @@
+NOTE: This is a copied version, with support for vite 8.
+
 <img src="./header-image.png" alt="" />
 <p align="center">
 <img src="https://badgen.net/badge/license/MIT/blue" />
